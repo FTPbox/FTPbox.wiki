@@ -6,7 +6,8 @@ The `-console` parameter will open a console window along with FTPbox that displ
 
 #### Debug
 
-The `-debug` parameter will save all debug information to `%AppData%\Roaming\FTPbox\Debug.html`. Old logs are erased every time `-debug` is used.
+The `-debug` parameter will save all debug information to `%AppData%\Roaming\FTPbox\Debug.html`.  
+Old logs are erased every time `-debug` is used.
 
 _Note: The portable version will save Debug.html in the executable's folder._
 
