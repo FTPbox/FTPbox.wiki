@@ -1,10 +1,10 @@
 | Language              | Translator(s)             |
 | :-------------------: |:------------------------: |
-| English               | Ioannis G.                |
-| Spanish               | Andres C.                 |
-| French                | Benjamin G. - Tornior B. - Ariane B. | 
-| German                | Johannes S.               |
-| Greek                 | Ioannis G.                |
+| English               | [Ioannis G.](/JohnTheGr8) |
+| Spanish               | [Andres C.](https://twitter.com/at_andres)|
+| French                | [Benjamin G.](/panyamin) - Tornior B. - Ariane B. | 
+| German                | [Johannes S.](/schickling)|
+| Greek                 | [Ioannis G.](/JohnTheGr8) |
 | Turkish               | Murat A. - Serkan G.      |
 | Dutch                 | Timothy L.                |
 | Italian               | Carlo L.                  |
