@@ -20,4 +20,4 @@ Credits
 * [Andrés Canelones](http://andrescanelones.me/): Web/logo design
 * [Orfeas Z.](/OrfeasZ): Logging class
 * [Johannes S.](/schickling): WebUI developer
-* [All translators](https://github.com/FTPbox/FTPbox/wiki/Translator-List)
+* [All translators](https://github.com/FTPbox/FTPbox/wiki/Translators-List)
