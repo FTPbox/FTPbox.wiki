@@ -17,7 +17,7 @@ Translating FTPbox is pretty straight-forward:
 
 Manually sending the file via email has been preferred because:
 - I can get back to you and say thanks.
-- I can put your name in the [list of translators](https://github.com/FTPbox/FTPbox/wiki/Translators-List)
+- I can put your name in the [list of translators](https://github.com/FTPbox/FTPbox/wiki/Translators-List).
 
 #### Releasing
 
