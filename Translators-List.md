@@ -5,10 +5,10 @@
 | French                | [Benjamin G.](/panyamin) - Tornior B. - Ariane B. | 
 | German                | [Johannes S.](/schickling)|
 | Greek                 | [Ioannis G.](/JohnTheGr8) |
-| Turkish               | Murat A. - Serkan G.      |
+| Turkish               | Murat A. - Serkan G. - Uğur K. |
 | Dutch                 | Timothy L.                |
 | Italian               | Carlo L.                  |
-| Brazilian Portuguese  | Rafael C. - Guilherme E.  |
+| Brazilian Portuguese  | Rafael C. - Guilherme E. - Gabriel B. |
 | Faroese               | Bogi W.                   |
 | Russian               | Edgar M.                  |            
 | Romanian              | Serban C.                 |
