@@ -8,7 +8,7 @@
 | Turkish               | Murat A. - Serkan G. - Uğur K. |
 | Dutch                 | Timothy L.                |
 | Italian               | Carlo L.                  |
-| Brazilian Portuguese  | Rafael C. - Guilherme E. - Gabriel B. |
+| Brazilian Portuguese  | Rafael C. - Guilherme E. - [Gabriel B.](https://twitter.com/Gabriel_SdB) |
 | Faroese               | Bogi W.                   |
 | Russian               | Edgar M.                  |            
 | Romanian              | Serban C.                 |
