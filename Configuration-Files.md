@@ -2,8 +2,7 @@ Configuration files are used to store user preferences and profiles (in JSON for
 The files can be found in: ``%AppData%\Roaming\FTPbox\``  
 _Note: The portable version will store the files in the executable's folder._
 
-Manual editting of the configuration files is not recommended.  
-_Note: The configuration files are not removed when uninstalling FTPbox._
+Manual editing of the configuration files is not recommended.
 
 #### General
 
