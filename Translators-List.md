@@ -7,7 +7,7 @@
 | Greek                 | [Ioannis G.](/JohnTheGr8) |
 | Turkish               | Murat A. - Serkan G. - Uğur K. |
 | Dutch                 | Timothy L.                |
-| Italian               | Carlo L.                  |
+| Italian               | Carlo L. - Roberto M.     |
 | Brazilian Portuguese  | Rafael C. - Guilherme E. - [Gabriel B.](https://twitter.com/Gabriel_SdB) |
 | Faroese               | Bogi W.                   |
 | Russian               | Edgar M.                  |            
