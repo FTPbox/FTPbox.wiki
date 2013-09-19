@@ -11,7 +11,7 @@ Please provide as many details as possible regarding your issue.
 ie: When did the issue occur, how to reproduce it, etc.
 
 If possible, also include:
-- Debug log file (see [Parameters](https://github.com/FTPbox/FTPbox/wiki/Parameters) on how to generate it)
+- Debug log file (click `View Log` from Options to locate it)
 - Server and client details (FTP Server, local operating system etc)
 
 Requests
