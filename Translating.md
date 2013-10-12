@@ -3,7 +3,7 @@
 Translating FTPbox is pretty straight-forward:
 
 1. Run FTPbox and open the Options form.
-2. Open the `Language` tab and click `Translate`.
+2. From the `General` tab click the `Translate` button.
 3. Select what you want and then press `Continue`:
     * Write a new translation:  
       Type your language name and short-code ( [ISO 639-1](http://en.wikipedia.org/wiki/ISO_639-1) ).
