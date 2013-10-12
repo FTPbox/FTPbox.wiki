@@ -32,3 +32,4 @@
 | Czech                 | Miroslav B.               |
 | Hebrew                | Zeev S.                   |
 | Serbian               | Marko K. - Ozzii          |
+| Basque                | Ander G.                  |
