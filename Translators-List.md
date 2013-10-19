@@ -22,14 +22,14 @@
 | Chinese               | Steve Y. - Ben K.         |
 | Lithuanian            | Vitalijus G.              |
 | Dansk                 | Jesper L.                 |
-| Polish                | Radosław W. - Piotr C.    |
+| Polish                | Radosław W. - Piotr C. - Mirosław K. |
 | Croatian              | Borislav D.               |
 | Slovak                | Gergő Á.                  |
 | Portuguese            | Frederico C. - José R. - Jorge L. |
 | Galician              | Dani M.F.                 |
 | Slovenian             | Gregor K.                 |
 | Thai                  | Pitchaya B.               |
-| Czech                 | Miroslav B.               |
+| Czech                 | Miroslav B. - Jan C.      |
 | Hebrew                | Zeev S.                   |
 | Serbian               | Marko K. - Ozzii          |
 | Basque                | Ander G.                  |
