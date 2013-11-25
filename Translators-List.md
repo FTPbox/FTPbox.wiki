@@ -3,7 +3,7 @@
 | English               | [Ioannis G.](/JohnTheGr8) |
 | Spanish               | [Andres C.](https://twitter.com/at_andres)|
 | French                | [Benjamin G.](/panyamin) - Tornior B. - Ariane B. | 
-| German                | [Johannes S.](/schickling)|
+| German                | [Johannes S.](/schickling) - Sebastian L. - Manfred M. - Hendrik S.|
 | Greek                 | [Ioannis G.](/JohnTheGr8) |
 | Turkish               | Murat A. - Serkan G. - Uğur K. |
 | Dutch                 | Timothy L.                |
