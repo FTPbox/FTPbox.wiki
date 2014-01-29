@@ -25,7 +25,7 @@
 | Polish                | Radosław W. - Piotr C. - Mirosław K. |
 | Croatian              | Borislav D.               |
 | Slovak                | Gergő Á.                  |
-| Portuguese            | Frederico C. - José R. - Jorge L. |
+| Portuguese            | Frederico C. - José R. - Jorge L. - Rui Pedro B. |
 | Galician              | Dani M.F.                 |
 | Slovenian             | Gregor K.                 |
 | Thai                  | Pitchaya B.               |
