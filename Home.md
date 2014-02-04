@@ -5,6 +5,7 @@ Usage
 
 * [Parameters](https://github.com/FTPbox/FTPbox/wiki/Parameters)
 * [Configuration files](https://github.com/FTPbox/FTPbox/wiki/Configuration-Files)
+* [Removing the Right-Click Menu](https://github.com/FTPbox/FTPbox/wiki/Removing-the-Right-Click-Menu)
 
 Contributing
 ---
