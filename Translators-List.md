@@ -1,7 +1,7 @@
 | Language              | Translator(s)             |
 | :-------------------: |:------------------------: |
 | English               | [Ioannis G.](/JohnTheGr8) |
-| Spanish               | [Andres C.](https://twitter.com/at_andres)|
+| Spanish               | [Andres C.](https://twitter.com/at_andres) - Pablo C. |
 | French                | [Benjamin G.](/panyamin) - Tornior B. - Ariane B. - [Samuel M.](/zessx) | 
 | German                | [Johannes S.](/schickling) - Sebastian L. - Manfred M. - Hendrik S.|
 | Greek                 | [Ioannis G.](/JohnTheGr8) |
@@ -25,7 +25,7 @@
 | Polish                | Radosław W. - Piotr C. - Mirosław K. |
 | Croatian              | Borislav D.               |
 | Slovak                | Gergő Á.                  |
-| Portuguese            | Frederico C. - José R. - Jorge L. - Rui Pedro B. |
+| Portuguese            | Frederico C. - José R. - Jorge L. - Rui Pedro B. - [Adriano A.](https://twitter.com/adrianoafonso) |
 | Galician              | Dani M.F.                 |
 | Slovenian             | Gregor K.                 |
 | Thai                  | Pitchaya B.               |
