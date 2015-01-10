@@ -6,7 +6,7 @@
 | German                | [Johannes S.](/schickling) - Sebastian L. - Manfred M. - Hendrik S.|
 | Greek                 | [Ioannis G.](/JohnTheGr8) |
 | Turkish               | Murat A. - Serkan G. - Uğur K. |
-| Dutch                 | Timothy L.                |
+| Dutch                 | Timothy L. - Swen N.      |
 | Italian               | Carlo L. - Roberto M.     |
 | Brazilian Portuguese  | Rafael C. - Guilherme E. - [Gabriel B.](https://twitter.com/Gabriel_SdB) |
 | Faroese               | Bogi W.                   |
