@@ -12,7 +12,7 @@
 | Faroese               | Bogi W.                   |
 | Russian               | Edgar M.                  |            
 | Romanian              | Serban C.                 |
-| Swedish               | Sven S. - David E. - Nadim A. |
+| Swedish               | Sven S. - David E. - Nadim A. - Thomas N. |
 | Korean                | Dongyoung K.              |
 | Albanian              | Redis K.                  |
 | Japanese              | Keiji O.                  |
