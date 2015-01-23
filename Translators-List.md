@@ -21,7 +21,7 @@
 | Hungarian             | Ferenc S.                 |
 | Chinese               | Steve Y. - Ben K.         |
 | Lithuanian            | Vitalijus G.              |
-| Dansk                 | Jesper L.                 |
+| Dansk                 | Jesper L. - Mads H.       |
 | Polish                | Radosław W. - Piotr C. - Mirosław K. |
 | Croatian              | Borislav D.               |
 | Slovak                | Gergő Á.                  |
