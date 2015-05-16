@@ -3,7 +3,7 @@
 | English               | [Ioannis G.](/JohnTheGr8) |
 | Spanish               | [Andres C.](https://twitter.com/at_andres) - Pablo C. |
 | French                | [Benjamin G.](/panyamin) - Tornior B. - Ariane B. - [Samuel M.](/zessx) | 
-| German                | [Johannes S.](/schickling) - Sebastian L. - Manfred M. - Hendrik S.|
+| German                | [Johannes S.](/schickling) - Sebastian L. - Manfred M. - Hendrik S. - Ilga B. - Till H.|
 | Greek                 | [Ioannis G.](/JohnTheGr8) |
 | Turkish               | Murat A. - Serkan G. - Uğur K. |
 | Dutch                 | Timothy L. - Swen N.      |
@@ -33,3 +33,6 @@
 | Hebrew                | Zeev S.                   |
 | Serbian               | Marko K. - Ozzii          |
 | Basque                | Ander G.                  |
+| Arabic                | Ahmed Abo M.              |
+| Bulgarian             | Borislav M.               |
+| Indonesian            | Agit A.                   |
