@@ -22,7 +22,7 @@
 | Chinese               | Steve Y. - Ben K.         |
 | Lithuanian            | Vitalijus G.              |
 | Dansk                 | Jesper L. - Mads H.       |
-| Polish                | Radosław W. - Piotr C. - Mirosław K. |
+| Polish                | Radosław W. - Piotr C. - Mirosław K. - Andrzej R. |
 | Croatian              | Borislav D.               |
 | Slovak                | Gergő Á.                  |
 | Portuguese            | Frederico C. - José R. - Jorge L. - Rui Pedro B. - [Adriano A.](https://twitter.com/adrianoafonso) |
