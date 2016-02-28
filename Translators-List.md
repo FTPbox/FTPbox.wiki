@@ -6,7 +6,7 @@
 | German                | [Johannes S.](/schickling) - Sebastian L. - Manfred M. - Hendrik S. - Ilga B. - Till H.|
 | Greek                 | [Ioannis G.](/JohnTheGr8) |
 | Turkish               | Murat A. - Serkan G. - Uğur K. |
-| Dutch                 | Timothy L. - Swen N.      |
+| Dutch                 | Timothy L. - Swen N. - Gerrit H. |
 | Italian               | Carlo L. - Roberto M.     |
 | Brazilian Portuguese  | Rafael C. - Guilherme E. - [Gabriel B.](https://twitter.com/Gabriel_SdB) |
 | Faroese               | Bogi W.                   |
@@ -18,7 +18,7 @@
 | Japanese              | Keiji O.                  |
 | Vietnamese            | Nguyen D. B.              |
 | Norwegian             | Knut G. - Olav G. - Henrik B. |
-| Hungarian             | Ferenc S.                 |
+| Hungarian             | Ferenc S. - Botond C.         |
 | Chinese               | Steve Y. - Ben K.         |
 | Lithuanian            | Vitalijus G.              |
 | Dansk                 | Jesper L. - Mads H.       |
